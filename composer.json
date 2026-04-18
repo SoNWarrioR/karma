@@ -3,7 +3,7 @@
     "description": "Test task from karma8",
     "type": "project",
     "require": {
-        "phpunit/phpunit": "^9.5",
+        "phpunit/phpunit": "^12.5",
         "ext-curl": "*",
         "ext-pdo": "*",
         "ext-posix": "*"
